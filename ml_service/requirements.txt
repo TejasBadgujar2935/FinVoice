@@ -1,0 +1,14 @@
+fastapi==0.95.1
+uvicorn==0.22.0
+pydantic==1.10.7
+scikit-learn==1.2.2
+numpy==1.24.3
+pandas==2.0.1
+python-dotenv==1.0.0
+openai==0.27.6
+requests==2.30.0
+python-multipart==0.0.6
+yfinance==0.2.18
+tensorflow==2.13.0
+matplotlib==3.7.1
+datetime
